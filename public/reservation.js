@@ -1,3 +1,4 @@
+const messageFor = (text) => window.labasthusMessages?.[text] ?? text;
 const form = document.querySelector("#booking-form");
 const status = document.querySelector("#form-status");
 const submit = form.querySelector("button");
@@ -20,9 +21,9 @@ function validateStay() {
     depart.min = arrivee.min;
   }
   depart.setCustomValidity(depart.value && depart.value < depart.min
-    ? "Choisissez une date de départ après l’arrivée." : "");
+    ? messageFor("Choisissez une date de départ après l’arrivée.") : "");
   const guests = Number(adultes.value) + Number(enfants.value) + Number(nourrissons.value);
-  adultes.setCustomValidity(guests > 70 ? "Indiquez un groupe de 70 personnes maximum." : "");
+  adultes.setCustomValidity(guests > 70 ? messageFor("Indiquez un groupe de 70 personnes maximum.") : "");
 }
 
 arrivee.min = todayInFrance();
@@ -38,7 +39,7 @@ form.addEventListener("submit", async (event) => {
   if (!form.reportValidity()) return;
 
   submit.disabled = true;
-  submit.textContent = "Envoi en cours…";
+  submit.textContent = messageFor("Envoi en cours…");
   status.removeAttribute("data-error");
   status.textContent = "";
 
@@ -51,11 +52,11 @@ form.addEventListener("submit", async (event) => {
     const result = await response.json();
     if (!response.ok) {
       status.dataset.error = "";
-      status.textContent = result.message;
+      status.textContent = messageFor(result.message);
       if (result.field && form.elements.namedItem(result.field)) {
         const input = form.elements.namedItem(result.field);
         input.focus();
-        input.setCustomValidity(result.message);
+        input.setCustomValidity(messageFor(result.message));
         input.reportValidity();
         input.addEventListener("input", () => input.setCustomValidity(""), { once: true });
         return;
@@ -63,14 +64,14 @@ form.addEventListener("submit", async (event) => {
     } else {
       form.reset();
       validateStay();
-      status.textContent = "Votre demande a bien été envoyée. Nous vous répondrons par e-mail pour les disponibilités et le devis.";
+      status.textContent = messageFor("Votre demande a bien été envoyée. Nous vous répondrons par e-mail pour les disponibilités et le devis.");
     }
   } catch {
     status.dataset.error = "";
-    status.textContent = "L’envoi n’a pas abouti. Réessayez ou écrivez à contact@labasthus.com.";
+    status.textContent = messageFor("L’envoi n’a pas abouti. Réessayez ou écrivez à contact@labasthus.com.");
   } finally {
     submit.disabled = false;
-    submit.textContent = "Envoyer ma demande";
+    submit.textContent = messageFor("Envoyer ma demande");
   }
   status.focus();
 });

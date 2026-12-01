@@ -1,0 +1,23 @@
+window.labasthusMessages = {
+  "Langue": "Lingua",
+  "Choisissez une date de départ après l’arrivée.": "Scegli una data di partenza dopo l'arrivo.",
+  "Indiquez un groupe de 70 personnes maximum.": "Indicare un gruppo di massimo 70 persone.",
+  "Envoi en cours…": "Invio in corso…",
+  "Votre demande a bien été envoyée. Nous vous répondrons par e-mail pour les disponibilités et le devis.": "La tua richiesta è stata inviata Ti risponderemo via email per disponibilità e preventivo.",
+  "L’envoi n’a pas abouti. Réessayez ou écrivez à contact@labasthus.com.": "L'invio non è andato a buon fine. Riprova o scrivi a contact@labasthus.com.",
+  "Envoyer ma demande": "Invia la richiesta",
+  "Avis {current} sur {total}": "Recensione {current} di {total}",
+  "L’envoi est momentanément indisponible. Écrivez-nous à contact@labasthus.com.": "La spedizione è temporaneamente non disponibile. Scrivici a contact@labasthus.com.",
+  "Ouvrez le formulaire sur le site de La Basthus.": "Apri il modulo sul sito La Basthus.",
+  "Rechargez la page pour envoyer le formulaire.": "Ricarica la pagina per inviare il modulo.",
+  "Vérifiez votre demande et raccourcissez le message si nécessaire.": "Controlla la tua richiesta e accorcia il messaggio se necessario.",
+  "Rechargez la page et réessayez.": "Ricarica la pagina e riprova.",
+  "Indiquez votre prénom.": "Indica il tuo nome.",
+  "Indiquez votre nom.": "Indica il tuo nome.",
+  "Vérifiez votre adresse e-mail.": "Controlla il tuo indirizzo email.",
+  "Vérifiez votre numéro de téléphone.": "Controlla il tuo numero di telefono.",
+  "Choisissez une date d’arrivée à partir d’aujourd’hui.": "Scegli una data di arrivo da oggi.",
+  "Choisissez un type de séjour dans la liste.": "Scegli una tipologia di soggiorno dalla lista.",
+  "Limitez votre message à 2 000 caractères.": "Limita il tuo messaggio a 2.000 caratteri.",
+  "Indiquez un nombre de participants valide.": "Inserisci un numero valido di partecipanti."
+};

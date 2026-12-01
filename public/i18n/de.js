@@ -1,0 +1,23 @@
+window.labasthusMessages = {
+  "Langue": "Sprache",
+  "Choisissez une date de départ après l’arrivée.": "Wählen Sie ein Abreisedatum nach der Ankunft.",
+  "Indiquez un groupe de 70 personnes maximum.": "Geben Sie eine Gruppe von maximal 70 Personen an.",
+  "Envoi en cours…": "Wird gesendet…",
+  "Votre demande a bien été envoyée. Nous vous répondrons par e-mail pour les disponibilités et le devis.": "Ihre Anfrage wurde gesendet. Wir werden Ihnen per E-Mail bezüglich der Verfügbarkeit und des Angebots antworten.",
+  "L’envoi n’a pas abouti. Réessayez ou écrivez à contact@labasthus.com.": "Der Versand war nicht erfolgreich. Versuchen Sie es erneut oder schreiben Sie an contact@labasthus.com.",
+  "Envoyer ma demande": "Anfrage senden",
+  "Avis {current} sur {total}": "Bewertung {current} von {total}",
+  "L’envoi est momentanément indisponible. Écrivez-nous à contact@labasthus.com.": "Der Versand ist vorübergehend nicht möglich. Schreiben Sie uns an contact@labasthus.com.",
+  "Ouvrez le formulaire sur le site de La Basthus.": "Öffnen Sie das Formular auf der Website von La Basthus.",
+  "Rechargez la page pour envoyer le formulaire.": "Laden Sie die Seite neu, um das Formular abzusenden.",
+  "Vérifiez votre demande et raccourcissez le message si nécessaire.": "Überprüfen Sie Ihre Anfrage und kürzen Sie die Nachricht gegebenenfalls.",
+  "Rechargez la page et réessayez.": "Laden Sie die Seite neu und versuchen Sie es erneut.",
+  "Indiquez votre prénom.": "Geben Sie Ihren Vornamen an.",
+  "Indiquez votre nom.": "Geben Sie Ihren Namen an.",
+  "Vérifiez votre adresse e-mail.": "Überprüfen Sie Ihre E-Mail-Adresse.",
+  "Vérifiez votre numéro de téléphone.": "Überprüfen Sie Ihre Telefonnummer.",
+  "Choisissez une date d’arrivée à partir d’aujourd’hui.": "Wählen Sie ein Anreisedatum ab heute.",
+  "Choisissez un type de séjour dans la liste.": "Wählen Sie eine Aufenthaltsart aus der Liste.",
+  "Limitez votre message à 2 000 caractères.": "Begrenzen Sie Ihre Nachricht auf 2.000 Zeichen.",
+  "Indiquez un nombre de participants valide.": "Geben Sie eine gültige Teilnehmerzahl ein."
+};

@@ -1,0 +1,23 @@
+window.labasthusMessages = {
+  "Langue": "Language",
+  "Choisissez une date de départ après l’arrivée.": "Choose a departure date after arrival.",
+  "Indiquez un groupe de 70 personnes maximum.": "Indicate a group of 70 people maximum.",
+  "Envoi en cours…": "Sending…",
+  "Votre demande a bien été envoyée. Nous vous répondrons par e-mail pour les disponibilités et le devis.": "Your request has been sent. We will respond to you by email for availability and quote.",
+  "L’envoi n’a pas abouti. Réessayez ou écrivez à contact@labasthus.com.": "The sending was not successful. Try again or write to contact@labasthus.com.",
+  "Envoyer ma demande": "Send my enquiry",
+  "Avis {current} sur {total}": "Review {current} of {total}",
+  "L’envoi est momentanément indisponible. Écrivez-nous à contact@labasthus.com.": "Shipping is temporarily unavailable. Write to us at contact@labasthus.com.",
+  "Ouvrez le formulaire sur le site de La Basthus.": "Open the form on the La Basthus website.",
+  "Rechargez la page pour envoyer le formulaire.": "Reload the page to submit the form.",
+  "Vérifiez votre demande et raccourcissez le message si nécessaire.": "Check your request and shorten the message if necessary.",
+  "Rechargez la page et réessayez.": "Reload the page and try again.",
+  "Indiquez votre prénom.": "Indicate your first name.",
+  "Indiquez votre nom.": "Indicate your name.",
+  "Vérifiez votre adresse e-mail.": "Check your email address.",
+  "Vérifiez votre numéro de téléphone.": "Check your phone number.",
+  "Choisissez une date d’arrivée à partir d’aujourd’hui.": "Choose an arrival date from today.",
+  "Choisissez un type de séjour dans la liste.": "Choose a type of stay from the list.",
+  "Limitez votre message à 2 000 caractères.": "Limit your message to 2,000 characters.",
+  "Indiquez un nombre de participants valide.": "Enter a valid number of participants."
+};
