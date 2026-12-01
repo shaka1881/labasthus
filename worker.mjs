@@ -140,18 +140,29 @@ async function reservation(request, env) {
 }
 
 const formerPages = new Map([
-  ["/le-lieu", "#lieu"], ["/qui-sommesnous", "#projet"],
-  ["/le-projet", "#projet"], ["/les-habitants", "#projet"],
-  ["/nos-locations", "#tarifs"], ["/reserver", "#reservation"],
-  ["/contact", "#reservation"], ["/evenements", "#evenements"],
+  ["/accueil-labasthus", "/"],
+  ["/qui-sommesnous", "/le-projet"],
+  ["/evenements-liste", "/evenements"],
+  ["/reserver", "/#reservation"],
+  ["/contact", "/#acces"],
 ]);
 
 export default {
-  fetch(request, env) {
+  async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/$/, "") || "/";
     if (path === "/api/reservation") return reservation(request, env);
-    if (formerPages.has(path)) return Response.redirect(new URL("/" + formerPages.get(path), url), 302);
-    return env.ASSETS.fetch(request);
+    if (formerPages.has(path)) return Response.redirect(new URL(formerPages.get(path), url), 301);
+
+    const response = await env.ASSETS.fetch(request);
+    if (url.hostname === "www.labasthus.com" || url.hostname === "labasthus.com") return response;
+
+    const headers = new Headers(response.headers);
+    headers.set("X-Robots-Tag", "noindex");
+    return new Response(response.body, {
+      status: response.status,
+      statusText: response.statusText,
+      headers,
+    });
   },
 };

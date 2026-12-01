@@ -116,3 +116,22 @@ textarea { resize: vertical; }
   .header-inner .button { padding-inline: .85rem; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+.access {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  border-top: 1px solid var(--line);
+}
+.access address { margin-top: 1.25rem; font-style: normal; font-weight: 700; }
+.access iframe { width: 100%; height: auto; min-height: 19rem; aspect-ratio: 640 / 420; border: 0; background: #e7ebdc; }
+.subpage { max-width: 59rem; }
+.subpage h1 { font-size: clamp(3.1rem, 8vw, 6.5rem); margin-block: .6rem 1.5rem; }
+.subpage h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); margin-top: 2rem; }
+.subpage img, .subpage .nightly-rate { margin-block: 1.5rem; }
+.subpage .nightly-rate h2 { margin-top: 0; }
+.archive-list { padding-left: 1.3rem; }
+.archive-list li + li { margin-top: .5rem; }
+@media (max-width: 760px) {
+  .access { grid-template-columns: 1fr; }
+}

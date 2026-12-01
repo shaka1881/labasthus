@@ -1,0 +1,3 @@
+# La Basthus
+
+Pour toute modification de contenu public (texte, titre, tarif, image, événement, coordonnées ou URL), lis et applique la compétence [SEO La Basthus](.agents/skills/seo-labasthus/SKILL.md) dans la même intervention. Vérifie les éléments SEO associés aux pages modifiées avant de terminer.
