@@ -190,3 +190,16 @@ textarea { resize: vertical; }
 .place-history dt { font-weight: 700; }
 .place-booking { padding: clamp(1.25rem, 4vw, 2.5rem); background: #dce5cc; }
 @media (max-width: 480px) { .place-history div { grid-template-columns: 1fr; } }
+.residents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+.resident { background: var(--white); }
+.resident img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 38%; margin: 0; }
+.resident img.resident-illustration { object-fit: contain; object-position: center; padding: 1rem; background: #fff; }
+.resident > div { padding: 1.25rem; }
+.resident h2 { font-size: clamp(2.1rem, 3.5vw, 3rem); margin: 0; }
+.resident p { margin: .65rem 0 0; }
+.resident-links { display: flex; flex-wrap: wrap; gap: .35rem .75rem; list-style: none; padding: 0; margin: .75rem 0 0; }
