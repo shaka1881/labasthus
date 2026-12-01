@@ -1,0 +1,23 @@
+window.labasthusMessages = {
+  "Langue": "Taal",
+  "Choisissez une date de départ après l’arrivée.": "Kies een vertrekdatum na aankomst.",
+  "Indiquez un groupe de 70 personnes maximum.": "Geef een groep van maximaal 70 personen aan.",
+  "Envoi en cours…": "Bezig met verzenden…",
+  "Votre demande a bien été envoyée. Nous vous répondrons par e-mail pour les disponibilités et le devis.": "Uw aanvraag is verzonden. Wij zullen per e-mail reageren op de beschikbaarheid en offerte.",
+  "L’envoi n’a pas abouti. Réessayez ou écrivez à contact@labasthus.com.": "Het verzenden is niet gelukt. Probeer het opnieuw of schrijf naar contact@labasthus.com.",
+  "Envoyer ma demande": "Verstuur mijn aanvraag",
+  "Avis {current} sur {total}": "Review {current} van {total}",
+  "L’envoi est momentanément indisponible. Écrivez-nous à contact@labasthus.com.": "Verzending is tijdelijk niet mogelijk. Schrijf ons op contact@labasthus.com.",
+  "Ouvrez le formulaire sur le site de La Basthus.": "Open het formulier op de website van La Basthus.",
+  "Rechargez la page pour envoyer le formulaire.": "Laad de pagina opnieuw om het formulier te verzenden.",
+  "Vérifiez votre demande et raccourcissez le message si nécessaire.": "Controleer uw verzoek en verkort het bericht indien nodig.",
+  "Rechargez la page et réessayez.": "Laad de pagina opnieuw en probeer het opnieuw.",
+  "Indiquez votre prénom.": "Vermeld uw voornaam.",
+  "Indiquez votre nom.": "Vermeld uw naam.",
+  "Vérifiez votre adresse e-mail.": "Controleer uw e-mailadres.",
+  "Vérifiez votre numéro de téléphone.": "Controleer uw telefoonnummer.",
+  "Choisissez une date d’arrivée à partir d’aujourd’hui.": "Kies een aankomstdatum vanaf vandaag.",
+  "Choisissez un type de séjour dans la liste.": "Kies een type verblijf uit de lijst.",
+  "Limitez votre message à 2 000 caractères.": "Beperk uw bericht tot 2.000 tekens.",
+  "Indiquez un nombre de participants valide.": "Vul een geldig aantal deelnemers in."
+};

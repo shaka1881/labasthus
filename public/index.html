@@ -76,6 +76,16 @@
   <link rel="stylesheet" href="/style.css">
   <script defer src="/reservation.js"></script>
   <script defer src="/avis.js"></script>
+
+  <!-- alternates -->
+  <link rel="alternate" hreflang="fr" href="https://www.labasthus.com/">
+  <link rel="alternate" hreflang="en" href="https://www.labasthus.com/en/">
+  <link rel="alternate" hreflang="de" href="https://www.labasthus.com/de/">
+  <link rel="alternate" hreflang="nl" href="https://www.labasthus.com/nl/">
+  <link rel="alternate" hreflang="es" href="https://www.labasthus.com/es/">
+  <link rel="alternate" hreflang="it" href="https://www.labasthus.com/it/">
+  <link rel="alternate" hreflang="x-default" href="https://www.labasthus.com/">
+  <!-- /alternates -->
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -86,6 +96,9 @@
         <a href="#lieu">Le lieu</a><a href="#sejours">Les séjours</a><a href="#tarifs">Tarifs</a><a href="/evenements">Événements</a>
       </nav>
       <a class="button button-green" href="#reservation">Demander un devis</a>
+      <!-- languages -->
+      <details class="language-switch"><summary aria-label="Langue: Français">FR</summary><ul><li><a href="/" lang="fr" hreflang="fr" aria-current="page">Français</a></li><li><a href="/en/" lang="en" hreflang="en">English</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/it/" lang="it" hreflang="it">Italiano</a></li></ul></details>
+      <!-- /languages -->
     </div>
   </header>
   <main id="contenu">
@@ -258,7 +271,7 @@
             <label>Enfants (2 à 16 ans)<input name="enfants" type="number" inputmode="numeric" min="0" max="70" value="0"></label>
             <label>Nourrissons (moins de 2 ans)<input name="nourrissons" type="number" inputmode="numeric" min="0" max="70" value="0"></label>
           </div>
-          <label>Type de séjour <select name="type"><option value="">Choisir si vous le souhaitez</option><option>Stage ou retraite</option><option>Séjour associatif</option><option>Famille ou amis</option><option>Résidence artistique</option><option>Autre</option></select></label>
+          <label>Type de séjour <select name="type"><option value="">Choisir si vous le souhaitez</option><option value="Stage ou retraite">Stage ou retraite</option><option value="Séjour associatif">Séjour associatif</option><option value="Famille ou amis">Famille ou amis</option><option value="Résidence artistique">Résidence artistique</option><option value="Autre">Autre</option></select></label>
         </fieldset>
         <fieldset><legend>Options et précisions</legend>
           <div class="checks"><label class="check"><input name="draps" type="checkbox" value="oui"> Location de draps</label><label class="check"><input name="menage" type="checkbox" value="oui"> Ménage</label></div>

@@ -17,3 +17,9 @@ Dans Cloudflare Email Sending, activer le domaine d’envoi `labasthus.com` et, 
 La compétence [SEO La Basthus](.agents/skills/seo-labasthus/SKILL.md) s’applique à chaque modification de contenu. Le sitemap et les URL canoniques désignent le domaine public. Le Worker ajoute `X-Robots-Tag: noindex` aux réponses d’aperçu.
 
 Lors de la bascule du domaine public sur cette version, vérifier la propriété Google Search Console, puis soumettre `https://www.labasthus.com/sitemap.xml`. Contrôler ensuite les pages indexées et les anciennes URL redirigées.
+
+## Langues
+
+Le français reste à la racine. Les versions anglaise, allemande, néerlandaise, espagnole et italienne sont sous `/en/`, `/de/`, `/nl/`, `/es/` et `/it/`. Le menu de langue garde la page équivalente.
+
+Modifier d’abord la page française, puis ses entrées dans `translations/*.json`. Lancer `python3 scripts/localize.py` avec Python 3.12 ou supérieur pour régénérer les pages, les messages d’interface et le sitemap. Le script signale les traductions manquantes et fonctionne sans accès réseau. Garder les valeurs de formulaire stables au-delà de leur libellé traduit.

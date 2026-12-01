@@ -17,7 +17,8 @@ function updateControls() {
   next.disabled = reviews.scrollLeft >= end - 1;
   if (singleCard.matches) {
     const current = Math.round(reviews.scrollLeft / cardStep()) + 1;
-    const label = `Avis ${current} sur ${reviews.children.length}`;
+    const pattern = window.labasthusMessages?.["Avis {current} sur {total}"] ?? "Avis {current} sur {total}";
+    const label = pattern.replace("{current}", current).replace("{total}", reviews.children.length);
     if (position.textContent !== label) position.textContent = label;
   } else {
     position.textContent = "";
