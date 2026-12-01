@@ -160,11 +160,16 @@ def render(path, source, lang, catalog):
     parser.flush()
     html = "".join(parser.output)
     label = parser.translate("Langue")
+
+    def flag(code):
+        country = "gb" if code == "en" else code
+        return f'<img class="language-flag" src="/images/flags/{country}.png" width="18" height="12" alt="">'
+
     links = "".join(f'<li><a href="{local_path(path, code)}" lang="{code}" hreflang="{code}"'
-                    f'{(" aria-current=\"page\"" if code == lang else "")}>{name}</a></li>'
+                    f'{(" aria-current=\"page\"" if code == lang else "")}>{flag(code)}{name}</a></li>'
                     for code, name in LANGUAGES.items())
     switch = (f'\n      <!-- languages -->\n      <details class="language-switch">'
-              f'<summary aria-label="{escape(label)}: {LANGUAGES[lang]}">{lang.upper()}</summary>'
+              f'<summary aria-label="{escape(label)}: {LANGUAGES[lang]}">{flag(lang)}{lang.upper()}</summary>'
               f'<ul>{links}</ul></details>\n      <!-- /languages -->\n    ')
     html = re.sub(r"(</nav>\s*<a class=\"button button-green\"[^>]*>[^<]*</a>)\s*",
                   lambda match: match[1] + switch, html, count=1)
