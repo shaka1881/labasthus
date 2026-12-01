@@ -92,7 +92,7 @@ async function reservation(request, env) {
   if (counts.adultes + counts.enfants + counts.nourrissons > 70) {
     return invalid("adultes", "Indiquez un groupe de 70 personnes maximum.");
   }
-  if (!env.RESEND_API_KEY || !env.RESERVATION_FROM_EMAIL) {
+  if (typeof env.EMAIL?.send !== "function") {
     return json({ message: unavailable }, 503);
   }
 
@@ -117,24 +117,16 @@ async function reservation(request, env) {
   ].join("\n");
 
   try {
-    const response = await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${env.RESEND_API_KEY}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        from: env.RESERVATION_FROM_EMAIL,
-        to: [mailbox],
-        reply_to: email,
-        subject: "La Basthus | Nouvelle demande de réservation",
-        text,
-      }),
-      signal: AbortSignal.timeout(10000),
+    await env.EMAIL.send({
+      from: "welcome@labasthus.com",
+      to: mailbox,
+      replyTo: email,
+      subject: "La Basthus | Nouvelle demande de réservation",
+      text,
     });
-    if (!response.ok) return json({ message: unavailable }, 502);
     return json({ ok: true });
-  } catch {
+  } catch (error) {
+    console.error("La Basthus reservation email failed", error?.code ?? "unknown");
     return json({ message: unavailable }, 502);
   }
 }

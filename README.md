@@ -4,15 +4,13 @@ Site du gîte et formulaire de demande de réservation. La branche `dev` est dé
 
 ## Développement
 
-Lancer `npx wrangler dev` puis ouvrir l’adresse indiquée. Sans configuration d’envoi, le formulaire valide la saisie et signale que l’envoi est indisponible.
+Lancer `npx wrangler dev` puis ouvrir l’adresse indiquée. Wrangler simule l’envoi en local.
 
-## Activer l’envoi de l’aperçu dev
+## Envoi des demandes de réservation
 
-1. Vérifier un domaine d’envoi dans Resend. Un sous-domaine dédié comme `envoi.labasthus.com` permet d’ajouter les entrées DNS d’envoi sans toucher aux entrées MX de la boîte OVH.
-2. Dans Cloudflare Workers → labasthus → Previews → dev, définir le secret `RESEND_API_KEY` et la variable `RESERVATION_FROM_EMAIL` avec une adresse de ce domaine vérifié, par exemple `reservation@envoi.labasthus.com`. Utiliser une clé d’envoi limitée à ce domaine et la garder hors du dépôt.
-3. Envoyer une demande de test depuis l’aperçu et contrôler sa réception dans `contact@labasthus.com`. Le visiteur est en Reply-To pour faciliter la réponse depuis OVH.
+Le binding `EMAIL` de Cloudflare Email Sending est déclaré dans `wrangler.jsonc` pour la production et l’aperçu. Il envoie depuis `welcome@labasthus.com` vers la boîte OVH `contact@labasthus.com`. Le visiteur est en Reply-To pour faciliter la réponse.
 
-Le formulaire collecte les informations nécessaires au devis et transmet la demande à la boîte existante via Resend. Le Worker ne conserve pas de copie et retourne un succès après acceptation de l’e-mail par Resend. Avant la mise en ligne publique, vérifier les mentions de confidentialité et de conservation, et configurer une limite de requêtes pour `POST /api/reservation` sur le domaine de production.
+Dans Cloudflare Email Sending, activer le domaine d’envoi `labasthus.com` et, si le compte l’exige, vérifier `contact@labasthus.com` comme destinataire. Conserver les entrées MX d’OVH pour la réception. Le formulaire confirme la demande quand Cloudflare accepte l’e-mail. Pour vérifier la livraison, envoyer une demande clairement identifiée comme test depuis le site et contrôler sa réception dans la boîte OVH.
 
 ## Référencement
 
