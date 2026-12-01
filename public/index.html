@@ -75,6 +75,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
   <script defer src="/reservation.js"></script>
+  <script defer src="/avis.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -132,6 +133,42 @@
           <article><h3>Familles et amis</h3><p>Pour une cousinade, un anniversaire ou quelques jours entre amis. Cuisinez ensemble et profitez de la vallée à votre rythme.</p><a href="#reservation" data-stay="Famille ou amis">Préparer des retrouvailles</a></article>
         </div>
       </div>
+    </section>
+    <section id="avis" class="section wrap reviews" aria-labelledby="avis-titre">
+      <div class="intro">
+        <h2 id="avis-titre">Ils ont séjourné à La Basthus</h2>
+        <div>
+          <p class="review-rating"><span class="review-stars" aria-hidden="true">★★★★★</span> <strong>4,8 sur 5</strong> · 133 avis Google</p>
+          <a href="https://www.google.fr/travel/hotels/entity/CgsIh4KE8oKM1Nn4ARAB">Lire tous les avis sur Google</a>
+        </div>
+      </div>
+      <ul class="review-track" id="avis-liste" tabindex="0" aria-label="Sélection de quatre avis Google">
+        <li class="review-card">
+          <h3>Séjour associatif</h3>
+          <p>Pour un temps de travail et de cohésion, le groupe a privatisé le gîte. Elcin a apprécié le confort de la literie, les deux cuisines et la disponibilité de l’équipe.</p>
+          <p class="review-author">Elcin A. · 5/5 · <time datetime="2026-09">septembre 2026</time></p>
+        </li>
+        <li class="review-card">
+          <h3>Organisation d’un stage</h3>
+          <p>Emmanuelle recommande La Basthus pour ses grandes salles de travail, sa cuisine équipée et son accueil chaleureux. Elle a aussi apprécié le calme et la proximité de la rivière.</p>
+          <p class="review-author">Emmanuelle S. · 5/5 · <time datetime="2026-07">juillet 2026</time></p>
+        </li>
+        <li class="review-card">
+          <h3>Week-end entre amis</h3>
+          <p>Pour ses 30 ans avec une vingtaine d’amis, Baptiste a apprécié l’espace dans les chambres et les salles, la gentillesse de l’accueil et la rivière toute proche.</p>
+          <p class="review-author">Baptiste P. · 5/5 · <time datetime="2026-09">septembre 2026</time></p>
+        </li>
+        <li class="review-card">
+          <h3>Week-end en famille</h3>
+          <p>Romain recommande le gîte pour les retrouvailles en famille ou entre amis, avec ou sans enfants. Il retient le calme du lieu, l’équipe et les gorges de la Méouge à proximité.</p>
+          <p class="review-author">Romain B. · 5/5 · <time datetime="2026-06">juin 2026</time></p>
+        </li>
+      </ul>
+      <div class="review-controls" hidden>
+        <button type="button" aria-controls="avis-liste" aria-label="Faire défiler les avis vers le début"><span aria-hidden="true">‹</span></button>
+        <button type="button" aria-controls="avis-liste" aria-label="Faire défiler les avis vers la fin"><span aria-hidden="true">›</span></button>
+      </div>
+      <p class="note">Avis Google résumés. Note et nombre d’avis relevés le 1er décembre 2026.</p>
     </section>
     <section id="tarifs" class="section wrap">
       <div class="intro"><h2>Les tarifs du gîte</h2><p>Demandez un devis pour connaître le prix de votre séjour selon vos dates et les besoins de votre groupe.</p></div>
