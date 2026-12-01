@@ -54,10 +54,11 @@ img { display: block; width: 100%; height: auto; }
 .intro { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: 2.5rem; }
 .intro p { margin: 0; max-width: 43ch; }
 .spaces, .pricing { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.2rem; }
+.spaces { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .space { background: var(--white); }
 .space img { aspect-ratio: 1.65; object-fit: cover; }
 .space-wide { grid-column: 1 / -1; }
-.space-wide img { aspect-ratio: 3 / 1; }
+.space-wide img { aspect-ratio: 1400 / 784; }
 .space > div { padding: 1.4rem; }
 .space p, .stay-grid p { margin-bottom: 0; }
 .dark { background: var(--pine); color: var(--white); }
@@ -65,6 +66,10 @@ img { display: block; width: 100%; height: auto; }
 .stay-grid article { display: flex; flex-direction: column; border-top: 1px solid #768b79; padding: 1.5rem 0 0; }
 .stay-grid p { flex: 1; }
 .stay-grid a { display: block; margin-top: 1.4rem; color: var(--lime); font-weight: 700; }
+.nightly-rate { padding: clamp(1.25rem, 3vw, 2.4rem); background: var(--pine); color: var(--white); }
+.nightly-rate p { display: flex; flex-wrap: wrap; align-items: baseline; gap: .55rem; margin: .55rem 0 0; }
+.nightly-rate .price { color: var(--lime); }
+.private-title { margin-top: 2rem; }
 .pricing article { padding: clamp(1rem,3vw,2.4rem); background: #e7ebdc; }
 .pricing p { margin: .55rem 0 0; }
 .price { font-size: clamp(2.5rem,6vw,5rem); font-variant-numeric: tabular-nums; }
@@ -100,15 +105,14 @@ textarea { resize: vertical; }
   .header-inner nav { display: none; }
   .hero { min-height: 39rem; }
   .hero::after { background: linear-gradient(0deg,#102118ed,#10211838); }
-  .intro, .project, .booking, .stay-grid { grid-template-columns: 1fr; }
+  .intro, .project, .booking, .stay-grid, .spaces { grid-template-columns: 1fr; }
   .project img { height: auto; }
   .facts { grid-template-columns: repeat(2,1fr); }
   .facts div:nth-child(3) { border-left: 0; }
   .facts div:nth-child(n + 3) { border-top: 1px solid var(--line); }
 }
 @media (max-width: 470px) {
-  .spaces, .form-grid, .group-grid { grid-template-columns: 1fr; }
-  .space-wide img { aspect-ratio: 1.65; }
+  .form-grid, .group-grid { grid-template-columns: 1fr; }
   .header-inner .button { padding-inline: .85rem; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
