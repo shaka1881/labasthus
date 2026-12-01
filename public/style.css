@@ -202,3 +202,24 @@ textarea { resize: vertical; }
 .resident h2 { font-size: clamp(2.1rem, 3.5vw, 3rem); margin: 0; }
 .resident p { margin: .65rem 0 0; }
 .resident-links { display: flex; flex-wrap: wrap; gap: .35rem .75rem; list-style: none; padding: 0; margin: .75rem 0 0; }
+.activity-feature {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  align-items: center;
+  background: #dce5cc;
+}
+.activity-feature img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.activity-feature > div { padding: clamp(1.25rem, 4vw, 3.5rem); }
+.activity-feature p { max-width: 46ch; }
+.activity-feature a, .activity-grid a { font-weight: 700; }
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+  margin-top: 2rem;
+}
+.activity-grid article { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.activity-grid h3 { font-size: clamp(1.85rem, 3vw, 2.6rem); }
+.activity-grid p { max-width: 52ch; }
+.activity-links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin: 2rem 0 0; }
+@media (max-width: 680px) { .activity-feature, .activity-grid { grid-template-columns: 1fr; } }
