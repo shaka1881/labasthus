@@ -1,11 +1,134 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LaBasthus</title>
+  <meta name="theme-color" content="#172d24">
+  <meta name="description" content="Privatisez La Basthus, écolieu et gîte de groupe de 70 couchages dans les Baronnies provençales. Stages, séjours associatifs et retrouvailles près des gorges de la Méouge.">
+  <title>La Basthus | Gîte de groupe dans les Baronnies provençales</title>
+  <link rel="icon" href="/images/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/reservation.js"></script>
 </head>
 <body>
-  <p>hello dev</p>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" translate="no">La Basthus<span>.</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="#lieu">Le lieu</a><a href="#sejours">Les séjours</a><a href="#tarifs">Tarifs</a>
+      </nav>
+      <a class="button button-green" href="#reservation">Demander un devis</a>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre">
+      <img class="hero-img" src="/images/hero.webp" width="1601" height="1200" alt="" fetchpriority="high">
+      <div class="wrap hero-content">
+        <p class="location">Barret-sur-Méouge · Hautes-Alpes</p>
+        <h1 id="titre">Un lieu pour<br>se retrouver.</h1>
+        <p>Un écolieu et gîte de groupe au cœur des Baronnies provençales, à deux pas des gorges de la Méouge.</p>
+        <a class="button button-lime" href="#reservation">Demander un devis</a>
+      </div>
+    </section>
+    <dl class="facts wrap" aria-label="La Basthus en chiffres">
+      <div><dt>70</dt><dd>couchages</dd></div><div><dt>19</dt><dd>chambres avec sanitaires</dd></div><div><dt>2</dt><dd>cuisines équipées</dd></div><div><dt>5 min</dt><dd>à pied de la rivière</dd></div>
+    </dl>
+    <section id="lieu" class="section wrap">
+      <div class="intro">
+        <h2>De la place pour être ensemble</h2>
+        <p>Ancienne colonie de vacances, La Basthus est aujourd’hui un écolieu habité et un gîte en autogestion. On s’y retrouve autour d’une grande table, dans une salle d’atelier ou dehors, avec la montagne pour horizon.</p>
+      </div>
+      <div class="spaces">
+        <article class="space space-wide">
+          <img src="/images/terrasse.webp" width="900" height="310" alt="Vue panoramique depuis la terrasse de La Basthus" loading="lazy">
+          <div><h3>Dehors, au pied des Baronnies</h3><p>Une grande terrasse, une prairie et les sentiers de la vallée. La Méouge est à cinq minutes à pied.</p></div>
+        </article>
+        <article class="space">
+          <img src="/images/salle.webp" width="900" height="600" alt="Salle des fêtes de La Basthus" loading="lazy">
+          <div><h3>Des salles qui s’adaptent</h3><p>Une salle d’activité de 65 m², une salle des fêtes de 120 m² et deux réfectoires modulables.</p></div>
+        </article>
+        <article class="space">
+          <img src="/images/chambre.webp" width="900" height="675" alt="Chambre du gîte La Basthus" loading="lazy">
+          <div><h3>Dormir sur place</h3><p>Des chambres de 2 à 8 lits, toutes avec salle d’eau et WC, dont une chambre accessible aux personnes à mobilité réduite.</p></div>
+        </article>
+      </div>
+    </section>
+    <section id="sejours" class="section dark">
+      <div class="wrap">
+        <div class="intro"><h2>À chaque groupe son séjour</h2><p>Racontez-nous ce que vous organisez. On vous aide à choisir les espaces et les options qui conviennent à votre groupe.</p></div>
+        <div class="stay-grid">
+          <article><h3>Stages et retraites</h3><p>Yoga, pratiques artistiques, ateliers ou formations. Alternez travail en salle, repas partagés et temps dehors.</p><a href="#reservation" data-stay="Stage ou retraite">Organiser un stage</a></article>
+          <article><h3>Associations et collectifs</h3><p>Réunissez votre équipe pour un temps de travail, une résidence ou un week-end associatif avec hébergement sur place.</p><a href="#reservation" data-stay="Séjour associatif">Préparer un séjour associatif</a></article>
+          <article><h3>Familles et amis</h3><p>Pour une cousinade, un anniversaire ou quelques jours entre amis. Cuisinez ensemble et profitez de la vallée à votre rythme.</p><a href="#reservation" data-stay="Famille ou amis">Préparer des retrouvailles</a></article>
+        </div>
+      </div>
+    </section>
+    <section id="tarifs" class="section wrap">
+      <div class="intro"><h2>Les tarifs de privatisation</h2><p>Deux repères pour réserver l’ensemble du gîte, jusqu’à 70 couchages. Demandez un devis pour connaître le prix de votre séjour selon vos dates et vos besoins.</p></div>
+      <div class="pricing">
+        <article><h3>Week-end</h3><p>2 nuits</p><p class="price">3 300 €</p></article>
+        <article><h3>Semaine</h3><p>7 nuits</p><p class="price">9 000 €</p></article>
+      </div>
+      <p class="note">Montants TTC à titre indicatif, hors taxe de séjour et options.</p>
+      <details><summary>Options et autres formats</summary>
+        <p>Draps et ménage à 5 € par personne chacun. Chauffage à 5 € par personne et par nuit. Restauration, matériel de sonorisation et vidéoprojecteur sur demande.</p>
+        <p>En dehors d’une privatisation, la nuitée est affichée à 28 € par personne. Résidence artistique à 60 € par jour ou salle d’activité à 100 € par jour, hors nuitées. Tarifs et disponibilité à confirmer par devis.</p>
+      </details>
+      <a class="button button-green" href="#reservation">Demander un devis</a>
+    </section>
+    <section class="project" id="projet">
+      <img src="/images/gorges.webp" width="900" height="445" alt="Paysage des Baronnies provençales" loading="lazy">
+      <div><h2>Un écolieu habité</h2><p>La Basthus est née d’un collectif d’amis qui a redonné vie à une ancienne colonie. Le projet associe habitat partagé, accueil de groupes et vie locale, avec le partage et l’entraide au quotidien.</p><p>Le gîte se trouve à Barret-sur-Méouge, à environ 25 minutes de Sisteron.</p><a href="https://www.openstreetmap.org/search?query=1%20mont%C3%A9e%20de%20Barret%20le%20Haut%2005300%20Barret-sur-M%C3%A9ouge">Voir l’adresse sur la carte</a></div>
+    </section>
+    <section id="evenements" class="section wrap events">
+      <div class="intro">
+        <h2>Un lieu qui vit au fil des saisons</h2>
+        <p>La Basthus a accueilli le Festi’Basthus avec l’association Béouge, des ateliers de vannerie et des stages de yoga du son. Si vous imaginez à votre tour un atelier, une résidence ou une rencontre, décrivez-nous votre projet.</p>
+      </div>
+      <a class="button button-green" href="#reservation">Parler de mon événement</a>
+    </section>
+    <section id="reservation" class="section wrap booking">
+      <div><h2>Parlons de votre séjour</h2><p>Envoyez votre demande directement à La Basthus. Nous vous répondrons par e-mail avec les disponibilités et un devis adapté à votre groupe.</p><p>Une question ? <a href="mailto:contact@labasthus.com">contact@labasthus.com</a></p></div>
+      <form action="/api/reservation" method="post" id="booking-form">
+        <p class="note">Les champs marqués d’un astérisque sont obligatoires.</p>
+        <fieldset><legend>Vos coordonnées</legend>
+          <div class="form-grid">
+            <label>Prénom *<input name="prenom" autocomplete="given-name" required maxlength="80"></label>
+            <label>Nom *<input name="nom" autocomplete="family-name" required maxlength="80"></label>
+            <label>Adresse e-mail *<input name="email" type="email" autocomplete="email" spellcheck="false" required maxlength="254"></label>
+            <label>Téléphone *<input name="telephone" type="tel" autocomplete="tel" required maxlength="32"></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Votre séjour</legend>
+          <div class="form-grid">
+            <label>Date d’arrivée *<input name="arrivee" type="date" required></label>
+            <label>Date de départ *<input name="depart" type="date" required></label>
+          </div>
+          <label class="check"><input name="flexible" type="checkbox" value="oui"> Mes dates sont flexibles</label>
+          <div class="group-grid">
+            <label>Adultes *<input name="adultes" type="number" inputmode="numeric" min="1" max="70" required></label>
+            <label>Enfants (2 à 16 ans)<input name="enfants" type="number" inputmode="numeric" min="0" max="70" value="0"></label>
+            <label>Nourrissons (moins de 2 ans)<input name="nourrissons" type="number" inputmode="numeric" min="0" max="70" value="0"></label>
+          </div>
+          <label>Type de séjour <select name="type"><option value="">Choisir si vous le souhaitez</option><option>Stage ou retraite</option><option>Séjour associatif</option><option>Famille ou amis</option><option>Résidence artistique</option><option>Autre</option></select></label>
+        </fieldset>
+        <fieldset><legend>Options et précisions</legend>
+          <div class="checks"><label class="check"><input name="draps" type="checkbox" value="oui"> Location de draps</label><label class="check"><input name="menage" type="checkbox" value="oui"> Ménage</label></div>
+          <label>Autre demande<textarea name="message" rows="4" maxlength="2000" aria-describedby="message-aide"></textarea></label>
+          <small id="message-aide">Précisez, si besoin, les salles, la restauration ou le matériel souhaités.</small>
+        </fieldset>
+        <div hidden><label>Site web<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <p class="note">La Basthus utilise vos coordonnées et les détails du séjour pour traiter votre demande et vous répondre. Vous pouvez nous écrire pour toute question sur vos données.</p>
+        <button class="button button-green" type="submit">Envoyer ma demande</button>
+        <p id="form-status" role="status" tabindex="-1"></p>
+        <noscript><p>Activez JavaScript pour envoyer le formulaire, ou écrivez à <a href="mailto:contact@labasthus.com">contact@labasthus.com</a>.</p></noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="dark"><div class="wrap footer-inner"><a class="brand" href="/" translate="no">La Basthus<span>.</span></a><address>1 montée de Barret le Haut<br>05300 Barret-sur-Méouge</address><a href="mailto:contact@labasthus.com">Contact</a><a href="https://www.instagram.com/labasthus/">Instagram</a><a href="https://www.facebook.com/LaBasthus">Facebook</a></div></footer>
 </body>
 </html>
