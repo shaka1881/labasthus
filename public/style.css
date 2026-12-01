@@ -103,7 +103,11 @@ textarea { resize: vertical; }
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 2rem); }
   .header-inner nav { display: none; }
-  .hero { min-height: 39rem; }
+  .section { padding-block: clamp(2.75rem, 8vw, 4rem); }
+  .hero { min-height: min(36rem, calc(100svh - 5rem)); }
+  .hero-content { padding-block: 3rem; }
+  .hero h1 { font-size: clamp(3.35rem, 11vw, 6rem); }
+  input:not([type="checkbox"]), textarea, select { font-size: 1rem; }
   .hero::after { background: linear-gradient(0deg,#102118ed,#10211838); }
   .intro, .project, .booking, .stay-grid, .spaces { grid-template-columns: 1fr; }
   .project img { height: auto; }
@@ -172,8 +176,23 @@ textarea { resize: vertical; }
 }
 .review-controls button:hover { background: var(--lime); }
 .review-controls button:disabled { opacity: .45; cursor: default; }
+.review-position:empty { display: none; }
 @media (max-width: 900px) { .review-track { grid-auto-columns: minmax(0, calc((100% - 1.2rem) / 2)); } }
-@media (max-width: 560px) { .review-track { grid-auto-columns: minmax(0, 90%); } }
+@media (max-width: 560px) {
+  .review-intro { gap: .75rem; margin-bottom: 1.25rem; }
+  .review-intro h2 { font-size: clamp(2.65rem, 9.5vw, 3.4rem); }
+  .review-intro > div { display: grid; gap: .35rem; }
+  .review-intro a { width: fit-content; padding-block: .3rem; font-size: .9rem; }
+  .review-track { grid-auto-columns: 100%; gap: .8rem; }
+  .review-track-enhanced { padding-bottom: 0; scrollbar-width: none; }
+  .review-card { padding: 1.25rem; border: 1px solid var(--line); border-radius: .85rem; }
+  .review-card h3 { font-size: 2rem; }
+  .review-card .review-author { border-top: 1px solid var(--line); padding-top: .75rem; }
+  .review-controls:not([hidden]) { align-items: center; justify-content: space-between; margin-block: .85rem; }
+  .review-controls button { width: 48px; height: 48px; touch-action: manipulation; }
+  .review-position { font-size: .9rem; font-variant-numeric: tabular-nums; color: var(--moss); }
+  .reviews > .note { margin-bottom: 0; }
+}
 .place-home-link { margin: 1.5rem 0 0; }
 .place-lead { max-width: 62ch; font-size: 1.15rem; }
 .place-nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-block: 1.5rem; }
