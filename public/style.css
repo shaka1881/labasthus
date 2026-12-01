@@ -198,7 +198,6 @@ textarea { resize: vertical; }
 }
 .resident { background: var(--white); }
 .resident img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 38%; margin: 0; }
-.resident img.resident-illustration { object-fit: contain; object-position: center; padding: 1rem; background: #fff; }
 .resident > div { padding: 1.25rem; }
 .resident h2 { font-size: clamp(2.1rem, 3.5vw, 3rem); margin: 0; }
 .resident p { margin: .65rem 0 0; }
