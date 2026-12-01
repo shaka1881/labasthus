@@ -12,6 +12,7 @@ function cardStep() {
 
 function updateControls() {
   const end = reviews.scrollWidth - reviews.clientWidth;
+  controls.hidden = end <= 1;
   previous.disabled = reviews.scrollLeft <= 1;
   next.disabled = reviews.scrollLeft >= end - 1;
   if (singleCard.matches) {
@@ -37,5 +38,4 @@ next.addEventListener("click", () => moveReviews(1));
 reviews.addEventListener("scroll", updateControls, { passive: true });
 window.addEventListener("resize", updateControls);
 updateControls();
-controls.hidden = false;
 reviews.classList.add("review-track-enhanced");
